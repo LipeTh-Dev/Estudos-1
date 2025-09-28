@@ -1,0 +1,10 @@
+        //Pergunte E De-conte
+let pergunta = prompt ("Digite Um Número De 1 a 100");
+let limite = -1;
+
+while (pergunta != limite){
+    console.log (pergunta)
+        pergunta -- 
+};
+
+Nota : digitar algo que não seja um número ou até mesmo um número negativo pode iniciar um loop infinito lagando o dispositivo experiencia não muito legal

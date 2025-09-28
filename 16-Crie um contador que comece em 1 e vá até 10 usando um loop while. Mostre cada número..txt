@@ -1,0 +1,8 @@
+        //Contar ate 10
+let contador = 0;
+let limite = 11;
+
+while (contador != limite){
+    console.log (contador)
+    contador ++
+};

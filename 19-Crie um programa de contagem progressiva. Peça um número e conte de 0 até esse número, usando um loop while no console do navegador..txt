@@ -1,0 +1,8 @@
+        //Pergunte E conte
+let pergunta = prompt ("Digite Um Número De 1 a 100");
+let contador = 0;
+
+while (contador <= pergunta){
+    console.log (contador)
+        contador ++
+};

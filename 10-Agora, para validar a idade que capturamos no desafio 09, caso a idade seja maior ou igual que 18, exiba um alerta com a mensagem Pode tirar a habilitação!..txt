@@ -1,0 +1,11 @@
+            //Idade Pra Tirar Carteira
+let pergunta = prompt  ("Quantos Anos Você Tem ?");
+let idade = 18;
+
+if (pergunta >= idade) {
+    alert ("Você Ja Pode Tirar A Carta De Habilitação!!")
+}   else if (pergunta < idade){
+    alert ("você Ainda Não Pode Tirar Habilitação!!");
+}   else {
+    alert ("Digite Uma Idade Válida")
+};

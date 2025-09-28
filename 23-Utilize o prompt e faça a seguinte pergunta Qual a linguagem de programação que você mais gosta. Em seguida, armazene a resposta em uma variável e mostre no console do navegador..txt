@@ -1,0 +1,4 @@
+        //Lnguagem Preferida
+let pergunta = prompt ("Qual È A Sua Linguagem De Programação Favorita?");
+let linguagem = pergunta;
+console.log (linguagem);

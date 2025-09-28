@@ -1,0 +1,2 @@
+            //Variavel Saldo Disponivel
+let Saldo = 1000

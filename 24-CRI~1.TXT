@@ -1,0 +1,5 @@
+        //O Calculo Estranho
+let valor1 = 2;
+let valor2 = 3;
+let resultado = valor1 + valor2
+console.log (`A Soma De ${valor1} E ${valor2} É Igual À ${resultado}.`);

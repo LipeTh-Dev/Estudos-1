@@ -1,0 +1,2 @@
+            //Variavel Número De Vendas 
+let NumeroVendas = 50

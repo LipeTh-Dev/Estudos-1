@@ -1,0 +1,13 @@
+            // Positivo Ou Negativo ?
+let pergunta = prompt ("Digite Um Número");
+let numero = 0;
+
+if (pergunta > numero){
+    alert ("Esse Número é Positivo.")
+}       else if (pergunta < numero){
+    alert ("Esse Número é Negativo.")
+}       else if (pergunta == numero){
+    alert ("Esse Número é Neutro.")
+} else {
+    alert ("Digite Um Número Válido.")
+};

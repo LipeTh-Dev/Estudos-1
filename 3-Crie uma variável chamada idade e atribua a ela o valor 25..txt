@@ -1,0 +1,2 @@
+            //Variavel Idade 
+let idade = 25

@@ -1,0 +1,24 @@
+diaDaSemana = prompt('Qual é o dia da semana?');
+if (diaDaSemana == 'Sábado') {
+    alert('Bom fim de semana!');
+} else if (diaDaSemana == 'Domingo') {
+    alert('Bom fim de semana!');
+} else {
+    alert('Boa semana!');
+}
+
+nota: essa é a versão que a alura oferece como resposta por ser um curso introdutório , mas eu não estava satisfeito com o resultado já que ´no código acima , o alert "boa semana" aparece se digitar qualquer coisa mesmo se não for um dia da semana por isso eu fiz uma pequena pesquisa sobre meu código e descobri que as ferramentas que eu teria que colocar eu não havia aprendido ainda mas eu ainda fiz o meu melhor no momento da circunstância .
+
+            //Qual é O Dia Da Semana ?
+let pergunta = prompt ("Qual é O Dia Da Semana ?");
+let fimsemana = ["Sábado" , "Domingo"];
+let iniciosemana = ["Segunda" , "Terça" , "Quarta" , "Quinta" , "Sexta"];
+
+if (fimsemana.includes(pergunta)){
+    alert ("Tenha Um Bom Fim De Semana ! :)")
+}       else if (iniciosemana.includes(pergunta)){
+    alert ("Tenha Uma Òtima Semana");
+}
+else {
+    alert ("Digite Um Dia Da Semana Válido !");
+} 

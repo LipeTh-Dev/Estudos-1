@@ -1,0 +1,10 @@
+            // Saldo Da Conta 
+let pergunta = prompt ("Digite sua Senha Para Ver Seu saldo");
+let senha = 123456789;
+let saldo = 500;
+
+if (pergunta == senha){
+    alert (`Olá Seu Saldo é ${saldo}`)
+}   else {
+    alert ("Senha Incorreta.")
+};

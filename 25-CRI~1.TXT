@@ -1,0 +1,5 @@
+        //O Calculo Estranho Porém Negativo
+let valor1 = 10;
+let valor2 = 4;
+let resultado = valor1 - valor2
+console.log (`A Diferença De ${valor1} E ${valor2} É Igual À ${resultado}.`);

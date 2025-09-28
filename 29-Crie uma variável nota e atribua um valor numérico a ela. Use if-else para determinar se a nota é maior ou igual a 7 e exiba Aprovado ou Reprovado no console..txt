@@ -1,0 +1,10 @@
+            //Boletim apertado
+let nota = parseInt(Math.random() * 10 + 1);
+let notaCorte = 7;
+console.log (nota);
+
+if (nota < notaCorte){
+    console.log ("Está reprovado")
+}   else if (nota >= notaCorte){
+    console.log ("Está aprovado")
+};

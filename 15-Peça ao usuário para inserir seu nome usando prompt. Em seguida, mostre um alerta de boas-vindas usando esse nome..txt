@@ -1,0 +1,8 @@
+            // Seja Bem Vindo
+let pergunta = prompt ("Olá, Digite Seu Nome");
+let nome = ("Felipe") ;
+if (pergunta == nome ){
+    alert ("Seja Bem Vindo!!")
+}       else {
+    alert ("Nome de Usuário inválido")
+};

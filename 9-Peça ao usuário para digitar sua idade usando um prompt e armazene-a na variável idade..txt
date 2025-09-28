@@ -1,0 +1,3 @@
+            //Idade Do Usuario
+let pergunta = prompt ("Qual é A Sua Idade?")
+let idade = pergunta

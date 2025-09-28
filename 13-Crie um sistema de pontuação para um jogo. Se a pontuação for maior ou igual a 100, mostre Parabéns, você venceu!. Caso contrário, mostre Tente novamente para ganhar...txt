@@ -1,0 +1,11 @@
+            // Pontuação De Jogo
+let pergunta = prompt ("Digite O Número Da Vitória!!!");
+let vitoria = 100;
+
+if (pergunta >= vitoria){
+    alert ("Você Venceu !!")
+}       else if (pergunta < vitoria){
+    alert ("Você Perdeu !!")
+} else {
+    alert("Digite Um Número Válido.")
+};
